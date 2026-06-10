@@ -1,0 +1,26 @@
+{
+  "name": "reactive-signals-ts",
+  "version": "1.0.0",
+  "description": "A small, glitch-free fine-grained reactivity library (signals, computeds, effects) in TypeScript with zero dependencies.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "test": "node --test test/",
+    "demo": "node examples/demo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "signals",
+    "reactivity",
+    "reactive",
+    "computed",
+    "effect",
+    "fine-grained",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
